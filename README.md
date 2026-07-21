@@ -1,4 +1,4 @@
-## Heyy, I'm Justen
+## Hey, I'm Justen
 
 CS student at William & Mary (minor in Data Science) who builds full-stack web apps. Most of my time lately goes to TypeScript on the front end and Python on the back.
 
